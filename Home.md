@@ -6,7 +6,7 @@ This program is free software: you can redistribute it and/or modify it under th
 ## loadingBar Functions and How-to
 ##### `loadingBar.loadingBar(totalSteps)`
 
-Create a new loading bar instance by calling `loadingBar.loadBar(totalsteps)`. The totalSteps argument should be a positive integer. Once initialized, a loading bar will be displayed on screen with 0% completion. If totalSteps 
+Create a new loading bar instance by calling `loadingBar.loadBar(totalsteps)`. The totalSteps argument should be a positive integer. Once initialized, a loading bar will be displayed on screen with 0% completion.
 
 ##### `loadingBar.stepComplete(completeSteps=1)`
 
